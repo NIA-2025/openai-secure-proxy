@@ -1,0 +1,18 @@
+# Python 관련 파일
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Cloud Build 또는 Docker 빌드 관련 임시 파일
+target/
+*.bak
+*.tmp
+
+# 비밀 정보 파일 (혹시라도 로컬 테스트 시 사용한다면)
+secrets.json
+api_key.txt
+
+# Cloud Run 배포를 위해 생성된 특정 환경 파일 (필요하다면 추가)
+.gcloudignore
+
